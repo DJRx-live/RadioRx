@@ -5,7 +5,7 @@
 */
 window.RX_CONFIG = {
   // Your Discord invite link (Server Settings > Invites > Create, set "never expire")
-  discordUrl: "",
+  discordUrl: "https://discord.gg/am6at4A6qM",
 
   // Your Buy Me a Coffee page, e.g. "https://buymeacoffee.com/yourname"
   coffeeUrl: "",
