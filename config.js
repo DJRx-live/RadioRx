@@ -36,5 +36,5 @@ window.RX_CONFIG = {
 
   // Ambient sounds for the mixer. Put MP3 loops in a "sounds" folder and list them here,
   // e.g. rain: "sounds/rain.mp3". Use sounds you have the rights to (CC0 or your own).
-  ambient: { rain: "", cafe: "", hum: "", fire: "" }
+  ambient: { rain: "", cafe: "", hum: "", fire: "sounds/fire.mp3" }
 };
