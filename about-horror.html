@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Radio Rx · Ward 13</title>
+<meta name="claude:search" content="The horror-mode About page for Radio Rx, a 24/7 internet radio station run by a med student from a bedroom in NYC. A campy 1960s B-movie take on the DJ's intro, with mint hospital tiles, blood-red drips, a TV-screen broadcast card, Pager Pete and the house rules.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Creepster&family=Yellowtail&family=Josefin+Sans:wght@400;600;700&family=Special+Elite&display=swap">
+<style>
+/* VOICE: campy B-movie narrator, same DJ underneath
+   IDEA: the DJ's case file from Ward 13
+   PICTURE: a mint TV set "transmitting from" NYC, Pager Pete in a spotlight
+   COLOUR and TYPE: night black, hospital mint, blood red, bubblegum pink; Creepster + Yellowtail + Josefin Sans
+   LAYOUT: drip header, big title, story beside the TV, Pete's line, house rules on tiles, sign-off */
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#121616;color:#F2E6CF;font:17px/1.65 'Josefin Sans',system-ui,sans-serif;overflow-x:clip}
+a{color:#F4B6C2}a:hover{color:#FFD3DB}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.tiles{background-color:#A8D5C2;background-image:linear-gradient(#E9F5EF 2px,transparent 2px),linear-gradient(90deg,#E9F5EF 2px,transparent 2px);background-size:44px 44px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;letter-spacing:1px;text-transform:uppercase;text-decoration:none}
+@keyframes ppbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes ppwave{0%,100%{transform:rotate(0)}50%{transform:rotate(-28deg)}}
+@keyframes ppblink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes ppled{0%,100%{opacity:1}50%{opacity:.15}}
+.pp-bob{animation:ppbob 2.6s ease-in-out infinite}.pp-arm{animation:ppwave 1.4s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}.pp-eye{animation:ppblink 4s infinite;transform-box:fill-box;transform-origin:center}.pp-led{animation:ppled 1s steps(2) infinite}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header style="background: #0A0C0C">
+<div class="wrap" style="padding-top: 16px; padding-bottom: 8px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center">
+<a href="horror.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none" aria-label="Radio Rx home">
+<svg width="64" height="44" viewBox="0 0 58 40" aria-hidden="true"><rect x="1.5" y="1.5" width="55" height="37" rx="9" fill="#A8D5C2" stroke="#F2E6CF" stroke-width="3"></rect><rect x="7" y="7" width="44" height="17" rx="3" fill="#CDEBA0" stroke="#121616" stroke-width="1"></rect><text x="29" y="20" text-anchor="middle" font-family="monospace" font-weight="700" font-size="9.5" fill="#121616">Rx 24/7</text><circle cx="42" cy="31" r="3.5" fill="#C1121F"></circle><circle cx="50" cy="31" r="3.5" fill="#F4B6C2"></circle></svg>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: 16px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">
+<a href="horror.html" style="color: #F2E6CF; text-decoration: none; padding: 12px">Listen</a>
+<a href="horror.html#study" style="color: #F2E6CF; text-decoration: none; padding: 12px">Study</a>
+<a href="about-horror.html" aria-current="page" style="color: #F2E6CF; text-decoration: underline; text-underline-offset: 6px; padding: 12px">About</a>
+<a href="about.html" style="display: flex; align-items: center; gap: 8px; background: #F4B6C2; color: #121616; text-decoration: none; padding: 10px 16px; border-radius: 999px"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="#FFFFFF" stroke="#121616" stroke-width="1.5"></circle><path d="M5 11c2-2 4 1 6-1s3 0 4-1" fill="none" stroke="#C1121F" stroke-width="1.5"></path></svg>Makeup wipe</a>
+<a href="[DISCORD INVITE]" style="background: #C1121F; color: #F2E6CF; text-decoration: none; padding: 12px 18px; border-radius: 999px">Join if you dare</a>
+</nav>
+</div>
+<svg viewBox="0 0 1200 44" preserveAspectRatio="none" style="display: block; width: 100%; height: 34px" aria-hidden="true"><path d="M0 0H1200V12H1100C1094 12 1094 36 1086 36C1078 36 1080 12 1072 12H930C924 12 924 28 918 28C912 28 912 12 906 12H760C752 12 754 44 744 44C734 44 736 12 728 12H560C554 12 554 26 548 26C542 26 542 12 536 12H380C372 12 374 38 364 38C354 38 356 12 348 12H200C194 12 194 30 188 30C182 30 182 12 176 12H60C54 12 54 24 48 24C42 24 42 12 36 12H0Z" fill="#C1121F"></path></svg>
+</header>
+
+<section class="wrap" style="padding-top: 48px; padding-bottom: 64px">
+<p style="margin: 0 0 10px; font-family: 'Special Elite', monospace; font-size: 15px; letter-spacing: 3px; color: #A8D5C2">FROM THE CASE FILES OF WARD 13…</p>
+<h1 style="margin: 0; font-family: 'Creepster', cursive; font-weight: 400; font-size: clamp(64px, 10vw, 120px); line-height: 0.9; letter-spacing: 2px; color: #FF5A5F">Meet the DJ</h1>
+<p style="margin: 16px 0 0; font-family: 'Yellowtail', cursive; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.2; color: #F4B6C2; max-width: 820px">a med student who should probably be doing flashcards right now.</p>
+<p style="margin: 18px 0 0; max-width: 640px; font-size: 19px; color: #D9CFBE">Instead, I built a radio station for med students and anyone else keeping a hospital running. I play it out of my bedroom in NYC.</p>
+</section>
+
+<section class="tiles" style="color: #121616">
+<div class="wrap" style="padding-top: 64px; padding-bottom: 64px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 460px; background: #F2E6CF; border: 4px solid #121616; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Creepster', cursive; font-weight: 400; font-size: 44px; letter-spacing: 2px; line-height: 1; color: #C1121F">The short version</h2>
+<p style="margin: 0">Studying is a lot, and somewhere between my four hundredth Anki card and another coffee, I decided the hospital deserved its own radio station.</p>
+<p style="margin: 0">Radio Rx plays around the clock, mellow while you study and louder late at night. Sometimes I'm in the booth picking songs by hand. Other times Pager Pete is haunting the halls and I'm, ideally, asleep.</p>
+<p style="margin: 0">I'm not a doctor yet, so nothing here is medical advice. The only thing I'm prescribing is volume.</p>
+</div>
+<div style="flex: 0 1 360px; position: relative; padding-top: 40px">
+<svg width="120" height="46" viewBox="0 0 120 50" aria-hidden="true" style="position: absolute; top: 0; left: 50%; margin-left: -60px"><line x1="60" y1="48" x2="20" y2="4" stroke="#121616" stroke-width="3"></line><line x1="60" y1="48" x2="100" y2="4" stroke="#121616" stroke-width="3"></line><circle cx="20" cy="4" r="4" fill="#C1121F"></circle><circle cx="100" cy="4" r="4" fill="#C1121F"></circle></svg>
+<div style="background: #F4B6C2; border: 4px solid #121616; border-radius: 28px; padding: 16px; box-shadow: 0 8px 0 #121616">
+<div style="background: #0E2A22; border: 8px solid #2B3A35; border-radius: 26px / 34px; padding: 20px; display: flex; flex-direction: column; gap: 8px; box-shadow: inset 0 0 28px rgba(182,227,107,0.25)">
+<span style="font-family: 'Special Elite', monospace; font-size: 13px; letter-spacing: 2px; color: #B6E36B">NOW TRANSMITTING FROM</span>
+<span style="font-family: 'Creepster', cursive; font-size: 32px; letter-spacing: 1px; line-height: 1.1; color: #E9F5EF">A bedroom in New York City</span>
+<span style="font-family: 'Special Elite', monospace; font-size: 14px; color: #A8D5C2">just a laptop and a mic</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 72px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: none; width: 210px; height: 210px; border-radius: 50%; border: 4px dashed #A8D5C2; background: #1C2424; display: flex; align-items: center; justify-content: center">
+<svg class="pp-bob" width="150" height="144" viewBox="-22 -10 148 142" role="img" aria-label="Pager Pete waving">
+<line x1="78" y1="18" x2="86" y2="4" stroke="#F2E6CF" stroke-width="4" stroke-linecap="round"></line><circle class="pp-led" cx="87" cy="4" r="4" fill="#FF5A5F"></circle>
+<g class="pp-arm"><path d="M16 64 L4 44" stroke="#F2E6CF" stroke-width="5" stroke-linecap="round"></path><circle cx="4" cy="42" r="6" fill="#F2E6CF" stroke="#F2E6CF" stroke-width="3"></circle></g>
+<path d="M88 66 L98 82" stroke="#F2E6CF" stroke-width="5" stroke-linecap="round"></path><circle cx="99" cy="84" r="6" fill="#F2E6CF" stroke="#F2E6CF" stroke-width="3"></circle>
+<rect x="14" y="18" width="76" height="86" rx="18" fill="#A8D5C2" stroke="#F2E6CF" stroke-width="4"></rect>
+<rect x="24" y="28" width="56" height="38" rx="6" fill="#CDEBA0" stroke="#F2E6CF" stroke-width="3"></rect>
+<rect class="pp-eye" x="36" y="38" width="8" height="10" fill="#121616"></rect><rect class="pp-eye" x="60" y="38" width="8" height="10" fill="#121616"></rect>
+<path d="M40 54h4v4h16v-4h4v4h-4v4H44v-4h-4z" fill="#121616"></path>
+<text x="52" y="82" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="11" fill="#121616">PETE</text>
+<circle cx="38" cy="93" r="5" fill="#C1121F" stroke="#F2E6CF" stroke-width="2"></circle><circle cx="52" cy="93" r="5" fill="#F4B6C2" stroke="#F2E6CF" stroke-width="2"></circle><circle cx="66" cy="93" r="5" fill="#F2E6CF" stroke="#F2E6CF" stroke-width="2"></circle>
+<rect x="30" y="104" width="10" height="14" rx="3" fill="#F2E6CF"></rect><rect x="64" y="104" width="10" height="14" rx="3" fill="#F2E6CF"></rect>
+</svg>
+</div>
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Creepster', cursive; font-weight: 400; font-size: clamp(44px, 6vw, 68px); letter-spacing: 2px; line-height: 0.95; color: #B6E36B">Stay or don't. I couldn't gaf.</h2>
+<p style="margin: 0; max-width: 620px; font-size: 19px; color: #D9CFBE"><span style="font-family: 'Yellowtail', cursive; font-size: 26px; color: #F4B6C2">But if you do stay,</span> I hope you have fun and rock out a little. You've earned it.</p>
+<p style="margin: 0; font-family: 'Special Elite', monospace; font-size: 15px; color: #A8D5C2">— DJ Rx</p>
+</div>
+</section>
+
+<section style="background: #0B1612; border-top: 3px solid #2B3A35; border-bottom: 3px solid #2B3A35">
+<div class="wrap" style="padding-top: 64px; padding-bottom: 64px">
+<h2 style="margin: 0 0 22px; font-family: 'Creepster', cursive; font-weight: 400; font-size: 46px; letter-spacing: 2px; color: #FF5A5F">Hospital policy</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="background: #121616; border: 2px solid #3A4744; border-radius: 16px; padding: 22px"><h3 style="margin: 0 0 6px; font-size: 18px; letter-spacing: 1px; text-transform: uppercase; color: #F2E6CF">Not medical advice</h3><p style="margin: 0; font-size: 16px; color: #D9CFBE">Anything said on air or in the chat is vibes, not care. Ask your attending.</p></div>
+<div style="background: #121616; border: 2px solid #3A4744; border-radius: 16px; padding: 22px"><h3 style="margin: 0 0 6px; font-size: 18px; letter-spacing: 1px; text-transform: uppercase; color: #F2E6CF">No patient info, ever</h3><p style="margin: 0; font-size: 16px; color: #D9CFBE">Vent about the shift, not the people in it. Posts that cross the line get removed.</p></div>
+<div style="background: #121616; border: 2px solid #3A4744; border-radius: 16px; padding: 22px"><h3 style="margin: 0 0 6px; font-size: 18px; letter-spacing: 1px; text-transform: uppercase; color: #F2E6CF">Music, legally</h3><p style="margin: 0; font-size: 16px; color: #D9CFBE">Everything we play is Creative Commons or used with the artist's permission. Bands, send me your stuff.</p></div>
+<div style="background: #121616; border: 2px solid #FF5A5F; border-radius: 16px; padding: 22px"><h3 style="margin: 0 0 6px; font-size: 18px; letter-spacing: 1px; text-transform: uppercase; color: #F2E6CF">Rough night?</h3><p style="margin: 0; font-size: 16px; color: #D9CFBE">If you're struggling, you can call or text 988 (the Suicide &amp; Crisis Lifeline, US), any time.</p></div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 72px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<h2 style="margin: 0; font-family: 'Creepster', cursive; font-weight: 400; font-size: clamp(44px, 6vw, 72px); letter-spacing: 2px; line-height: 0.95; color: #FF5A5F">Pull up a chair… if you dare.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<a href="horror.html" class="btn" style="background: #C1121F; color: #F2E6CF">Start listening</a>
+<a href="[BUY ME A COFFEE LINK]" class="btn" style="border: 2px solid #F4B6C2; color: #F4B6C2">Buy the doc a coffee</a>
+</div>
+</section>
+
+<footer style="background: #0A0C0C; padding: 22px 32px; text-align: center; font-family: 'Special Elite', monospace; font-size: 14px; color: #A8D5C2">No patients were harmed in the making of this station · music used under Creative Commons licenses or with artist permission</footer>
+
+<script src="config.js"></script>
+<script>
+{
+  const C = window.RX_CONFIG || {};
+  document.querySelectorAll('a[href="[DISCORD INVITE]"]').forEach((a) => { a.href = C.discordUrl || 'horror.html#join'; if (C.discordUrl) { a.target = '_blank'; a.rel = 'noopener'; } });
+  document.querySelectorAll('a[href="[BUY ME A COFFEE LINK]"]').forEach((a) => { a.href = C.coffeeUrl || 'horror.html#join'; if (C.coffeeUrl) { a.target = '_blank'; a.rel = 'noopener'; } });
+}
+</script>
+</body>
+</html>
